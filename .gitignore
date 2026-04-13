@@ -1,0 +1,7 @@
+# Git ignore for CamaraFria
+.gemini/
+.gemini-assistant/
+imagens exemplo/
+node_modules/
+.DS_Store
+Thumbs.db
